@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "en": {
+      "1 dringende Anfrage": "1 Urgent Request",
+      "Alle offenen Anfragen": "All Open Requests",
+      "Anfragen nach Kategorie": "Requests by Category",
+      "Bestätigen": "Confirm",
+      "Bestätigt": "Confirmed",
+      "Hohe Priorität": "High Priority",
+      "Hohe Priorität — offen": "High Priority — Open",
+      "Jetzt bestätigen": "Confirm Now",
+      "Keine offenen Hochprio-Anfragen — alles bestätigt.": "No open high-priority requests — all confirmed.",
+      "Löschen bestätigen": "Confirm Deletion",
+      "Neue Anfrage": "New Request",
+      "Noch keine Löschanfragen vorhanden.": "No deletion requests yet.",
+      "Ohne Titel": "Untitled",
+      "Priorität geändert": "Priority Changed",
+      "Unbekannt": "Unknown",
+      "Unbestätigt": "Unconfirmed",
+      "{0} dringende Anfragen": "{0} Urgent Requests",
+      "{0} offene Anfragen — alle im Blick.": "{0} open requests — all in view.",
+      "{0} — bestätigt": "{0} — Confirmed",
+      "{0} — dringende Löschanfragen warten auf Bestätigung.": "{0} — urgent deletion requests are awaiting confirmation."
+    }
+  },
+  "v": 1
+}

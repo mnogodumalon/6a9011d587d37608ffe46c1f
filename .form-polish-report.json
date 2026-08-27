@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Löschanfragen": {
+      "placeholders_set": 9,
+      "defaults_keys": ["antragsdatum", "prioritaet", "bestaetigung"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-/Anfrageverwaltung für GDPR-Löschanfragen. Keine Number-Felder, keine applookup-Ketten, keine berechenbaren Größen (Preise, Mengen, Dauern). fieldOrder gruppiert Antragsteller-Informationen in Spalten-Layout; defaults setzt Erfassungsdatum auf heute, Priorität auf Mittel (sensible Mittelposition), Bestätigung-Flag auf false (User muss explizit zustimmen)."
+    }
+  }
+}

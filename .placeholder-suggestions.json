@@ -1,0 +1,13 @@
+{
+  "LoeschanfragenDialog.tsx": {
+    "titel": "z. B. Kundendaten vom März 2025",
+    "beschreibung": "Kontext, Zeitraum, betroffene Datensätze oder spezielle Hinweise",
+    "kategorie": "Welche Datenkategorie betrifft die Anfrage?",
+    "prioritaet": "Wie dringend ist die Bearbeitung?",
+    "antragsteller_vorname": "z. B. Max",
+    "antragsteller_nachname": "z. B. Mustermann",
+    "antragsteller_email": "z. B. max@example.com",
+    "antragsdatum": "Wann wurde die Anfrage gestellt?",
+    "bestaetigung": "Ich habe die Anfrage überprüft"
+  }
+}
