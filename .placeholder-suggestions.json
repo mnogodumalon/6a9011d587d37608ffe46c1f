@@ -1,0 +1,13 @@
+{
+  "LoeschanfragenDialog.tsx": {
+    "titel": "z. B. Kundendatensatz 12345 löschen",
+    "beschreibung": "Grund für Löschung, betroffene Datensätze, Zeitrahmen...",
+    "antragsteller_vorname": "Dein Vorname",
+    "antragsteller_nachname": "Dein Nachname",
+    "antragsteller_email": "beispiel@unternehmen.de",
+    "antragsdatum": "Heute automatisch ausgefüllt",
+    "kategorie": "Welche Daten betroffen?",
+    "prioritaet": "Wie dringend?",
+    "bestaetigung": "Bestätige die Löschung"
+  }
+}

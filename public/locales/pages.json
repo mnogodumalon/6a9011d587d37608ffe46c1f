@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "&middot;": "·",
+      "Alle Löschanfragen sind bearbeitet.": "All deletion requests have been processed.",
+      "Anträge nach Kategorie": "Requests by Category",
+      "Bereits bestätigt": "Already Confirmed",
+      "Bestätigen": "Confirm",
+      "Bestätigt": "Confirmed",
+      "Heute": "Today",
+      "Hoch priorität": "High Priority",
+      "Jetzt bestätigen": "Confirm Now",
+      "Kategorie": "Category",
+      "Kategorie:": "Category:",
+      "Kategorienverteilung": "Category Distribution",
+      "Keine offenen Anträge — alles erledigt!": "No open requests — all done!",
+      "Löschen bestätigen": "Confirm Deletion",
+      "Löschen bestätigt": "Deletion Confirmed",
+      "Mehrere Anträge": "Multiple Requests",
+      "Neue Anfrage": "New Request",
+      "Neue Anfrage erfassen": "Capture New Request",
+      "Offen": "Open",
+      "Offene Anträge": "Open Requests",
+      "Ohne Titel": "Untitled",
+      "Priorität auf {0} geändert": "Priority changed to {0}",
+      "Unbekannt": "Unknown",
+      "Zurücksetzen": "Reset",
+      "{0} Anträge mit hoher Priorität — sofortiger Handlungsbedarf.": "{0} high-priority requests — immediate action required.",
+      "{0} offene Löschanfragen warten auf Bestätigung.": "{0} open deletion requests awaiting confirmation.",
+      "— hohe Priorität, sofortige Löschung erforderlich.": "— high priority, immediate deletion required.",
+      "— {0} Anträge mit hoher Priorität.": "— {0} high-priority requests."
+    }
+  },
+  "v": 1
+}

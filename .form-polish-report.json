@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Löschanfragen": {
+      "placeholders_set": 9,
+      "defaults_keys": ["antragsdatum", "prioritaet", "bestaetigung"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Form für Löschverwaltung — keine Preise, Stunden, Mengen oder Datumspaare vorhanden; nichts berechenbar"
+    }
+  }
+}
